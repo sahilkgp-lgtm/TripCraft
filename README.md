@@ -143,13 +143,13 @@ Pick a provider:
 
 ### 3. Try the weather MCP server standalone (Phase 1 sanity check)
 
-## awesome MCP Servers ##
+
 
 ```bash
 python custom_weather_mcp_server.py --self-test "Goa, India" 2025-12-10 2025-12-14
 python mcp_client.py "Goa, India" 2025-12-10 2025-12-14   # real MCP-over-stdio round trip
 ```
-
+## NOTE to Find more Servers to implement- Awesome MCP Servers ##
 ### 4. Run the app
 
 ```bash
